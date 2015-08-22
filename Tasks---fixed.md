@@ -8,7 +8,7 @@ Status: fixed, MG 22.08.2015
 
 ### Task03
 Build and test the object Vector3D_String  
-Status: fixed, MG 22.08.2015
+Status: fixed, MG 22.07.2015
 
 ### Task04
 Build and test the class RandomSolution.java  
