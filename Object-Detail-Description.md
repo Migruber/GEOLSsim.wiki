@@ -30,10 +30,11 @@ Object is more memory gently as the double object.
 
 Input (x_int, y_int, z_int) to a Vector3D - int [3]  
 
-Vector3D_String int[3]:  
+Vector3D_Int int[3]:  
 [0] first String position x  
                         [1] second String position y  
                         [2] third String position z  
+
 Methods:  
 Set(set object information)(return null)  
          Get(get object information)(return array[3])  
@@ -54,6 +55,7 @@ Vector3D_String String[3]:
 [0] first String position x  
                            [1] second String position y  
                            [2] third String position z  
+
 Methods:  
 Set(set object information)(return null)  
          Get(get object information)(return array[3])  
