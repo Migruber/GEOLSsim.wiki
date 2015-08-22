@@ -1,9 +1,9 @@
-# Page Description
+## Page Description
 In this page all new created objects are described - on going.
 Structure of this page and the chapters - objects.
 
 
-# Vector3D_Double
+## Vector3D_Double
 Short object to save a double array[] - as example the x,y,z component of the angles in the 3D place. 
 
 Input (x_double, y_double, z_double) to a Vector3D - double [3]  
@@ -24,7 +24,7 @@ Set(set object information)(return null)
          SetZ(get [2])(return [2])  
 
 
-# Vector3D_Int
+## Vector3D_Int
 Short object to save a int array[] - as example a x,y,z loop in the 3D place.   
 Object is more memory gently as the double object.  
 
@@ -46,7 +46,7 @@ Set(set object information)(return null)
          SetZ(get [2])(return [2])  
 
 
-# Vector3D_String  
+## Vector3D_String  
 Short object to save a string array[] - as example the x,y,z information of the angles in the 3D place. 
 
 Input (x_String, y_String, z_String) to a Vector3D - String [3]
@@ -66,7 +66,7 @@ Set(set object information)(return null)
          SetY(get [1])(return [1])  
          SetZ(get [2])(return [2])  
 
-# HexElement
+## HexElement
 
 This object is the hard of the hexagonal cluster.
 
