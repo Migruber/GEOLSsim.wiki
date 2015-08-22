@@ -74,6 +74,10 @@ Main:
 no main class  
 
 
+## Class: Test_RandomSolution.java
+Just a short test bench for the RandomSol class.
+
+
 ## Class: ClusterObject
 
 
