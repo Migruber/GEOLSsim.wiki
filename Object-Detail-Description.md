@@ -1,6 +1,5 @@
 ## Page Description
-In this page all new created objects are described - on going.
-Structure of this page and the chapters - objects.
+In this page all new created objects are described. The page is build ongoing, therefore the first information for all chapters - classes is always the date of last editing. 
 
 
 ## Vector3D_Double
