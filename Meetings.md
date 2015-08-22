@@ -1,5 +1,5 @@
 ## Introduction
-This page listed all open meetings.  
+This page listed all meetings.  
 Al meeting should have the following Information:    
 Member 1 to x and their date propose  
 Fixed Date Time  
