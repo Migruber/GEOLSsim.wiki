@@ -1,15 +1,16 @@
-# Classes General
+## Classes General
 
-# Class: ClusterObject
+The classes for the GEOLSsim are listed in this page. The page is build ongoing, therefore the first information for all classes is always the date of last editing.  
 
-## Description - class type
+## Class: Brushfunction_01.java
 
-## Variables - Type
+## Class: Brushfunction_02.jave
 
-## Methods
+## Class: RandomSolution.java
 
-### Method.SetHigth() 
 
-### Method.GetHigth()
+## Class: ClusterObject
+
+
 
 
