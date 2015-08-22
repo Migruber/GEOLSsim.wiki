@@ -1,5 +1,5 @@
 ## Description 
-All tasks are listed in this page. Also the status (open or closed) is displayed. in the pages open tasks snd closed tasks are shown details.
+All tasks are listed in this page. Also the status (open or closed) is displayed. In the pages open tasks and closed tasks are shown details.
 
 ## Tasks 2015/08 - 2015/12
 
@@ -20,3 +20,19 @@ Build and test the class RandomSolution.java
 Status: fixed, MG 16.08.2015
 
 ### Task05
+Build and test the class Brushfunction_01.java  
+Status: fixed, MG 26.08.2015
+
+### Task06
+Build and test the class Brushfunction_02.java  
+Status: fixed, MG 16.08.2015
+
+### Task07
+First step  
+Build and test a first structure of the object HexClusterPoint  
+Status: open
+
+### Task08
+First step  
+Build some Testbeches for ongoing tests  
+Status: open
