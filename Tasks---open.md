@@ -1,11 +1,19 @@
 ###Task07
-
 First step  
 Build and test a first structure of the object HexClusterPoint  
 Status: open
 
 ###Task08
-
 First step  
 Build some Testbeches for ongoing tests  
-Status: open
+Status: open  
+
+### Task09
+First step  
+Calculation of the Hexagonal Cluster Elements  
+Status: open  
+
+### Task10
+Organize members for the 4th meeting, mathematician and/or a physicist    
+Status: open  
+
