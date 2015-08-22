@@ -41,3 +41,8 @@ Status: open
 First step  
 Calculation of the Hexagonal Cluster Elements  
 Status: open
+
+### Task10
+Organize members for the 4th meeting, mathematician and/or a physicist  
+Status: open
+
