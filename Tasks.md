@@ -1,5 +1,5 @@
 ## Description 
-All tasks are listed in this page. Also the status (open or closed) is displayed. In the pages open tasks and closed tasks are shown details.
+All tasks are listed in this page. Also the status (open or closed) is displayed. In the pages open tasks and fixed tasks are shown details.
 
 ## Tasks 2015/08 - 2015/12
 
