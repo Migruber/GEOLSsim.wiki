@@ -7,10 +7,10 @@ Title and a short description
 Kind of meeting - personally, Skype...
 
 ### meeting01 - Personally
-Date: 20150720
-Members: Wilfried and Michael
+Date: 20150720  
+Members: Wilfried and Michael  
 Title: The GEOLSsim  
-Description: First meeting to get a overview about the GEOLSsim.
+Description: First meeting to get a overview about the GEOLSsim.  
 
 ### meeting02 - Personally
 Date: 20150729, 10.00-12.30  
