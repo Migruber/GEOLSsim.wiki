@@ -2,6 +2,7 @@
 Member1: Michael, 20150828, after midday  
 Member2: Wilfried,  
 Date:  
+Duration: MG 30min
 Title: The GEOLSsim, first calculations and the brush function  
 Description: Talk about the first calculation of the hexagonal cluster points - angles. Acceptance of the two brush functions.   
 
