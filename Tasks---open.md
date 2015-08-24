@@ -1,7 +1,8 @@
 ###Task07
 First step  
 Build and test a first structure of the object HexClusterPoint  
-Status: open
+first Version is wrong, next version will pushed tomorrow  
+Status: ongoing
 
 ###Task08
 First step  
