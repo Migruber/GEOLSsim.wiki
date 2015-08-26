@@ -21,3 +21,7 @@ Status: fixed, MG 26.08.2015
 ### Task06
 Build and test the class Brushfunction_02.java  
 Status: fixed, MG 16.08.2015
+
+### Task 12
+Create some C# scripts to implement a hexagon under Unity 5, for testing the calculation for the HexCluster   
+Status: fixed, MG 26.08.2015
