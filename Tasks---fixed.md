@@ -25,3 +25,8 @@ Status: fixed, MG 16.08.2015
 ### Task 12
 Create some C# scripts to implement a hexagon under Unity 5, for testing the calculation for the HexCluster   
 Status: fixed, MG 26.08.2015
+
+### Task 13
+update the Vector3D_Double object   
+function set default, 0.0d - positive Zero -> default for format double   
+Status: fixed, MG 24.08.2015
