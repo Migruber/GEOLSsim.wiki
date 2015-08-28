@@ -21,3 +21,11 @@ Status: open
 ### Task 11
 Set a date and a duration for the 3rd meeting, Skype  
 Status: ongoing
+
+### Task 14
+init a Hex cylinder for tests under unity   
+Status: ongoing, MG - planed fix 29.08.
+
+### Task 15
+init a group of hex cylinders with different xz, yz angles      
+Status: ongoing, MG - planed fix 02.09.   
