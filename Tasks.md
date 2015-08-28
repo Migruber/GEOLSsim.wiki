@@ -59,3 +59,11 @@ Status: fixed, MG 26.08.2015
 update the Vector3D_Double object   
 function set default, 0.0d - positive Zero -> default for format double   
 Status: fixed, MG 24.08.2015
+
+### Task 14
+init a Hex cylinder for tests under unity   
+Status: ongoing, MG - planed fix 29.08.
+
+### Task 15
+init a group of hex cylinders with different xz, yz angles      
+Status: ongoing, MG - planed fix 02.09.   
