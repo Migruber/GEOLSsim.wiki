@@ -18,10 +18,6 @@ Status: ongoing
 Organize members for the 4th meeting, mathematician and/or a physicist    
 Status: open  
 
-### Task 11
-Set a date and a duration for the 3rd meeting, Skype  
-Status: ongoing
-
 ### Task 14
 init a Hex cylinder for tests under unity   
 Status: ongoing, MG - planed fix 29.08.
