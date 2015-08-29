@@ -23,11 +23,15 @@ Status: done
 ### meeting03 - Skype
 Member1: Michael, 20150828, after midday  
 Member2: Wilfried,  
-Date:  
+Date: 28.09.2015 14.30-15.00  
 Duration: MG 30min  
 Title: The GEOLSsim, first calculations and the brush function  
 Description: Talk about the first calculation of the hexagonal cluster points - angles. Acceptance of the two brush functions.  
-Status: open   
+Gives a new ideas for the Hex Point calculation.  
+New Goals - Corner Stones:  
+Calculate the Hex Element as a point.  
+Element Groups: Medium: 7 Elements vs. 5 Elements, Figure ...  
+Status: done   
 
 ### meeting04 - Personally
 Member1: Michael, up to 20150817  
