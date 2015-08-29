@@ -30,3 +30,7 @@ Status: fixed, MG 26.08.2015
 update the Vector3D_Double object   
 function set default, 0.0d - positive Zero -> default for format double   
 Status: fixed, MG 24.08.2015
+
+### Task 11
+Set a date and a duration for the 3rd meeting, Skype  
+Status: fixed, for the 28.08.2015
