@@ -49,7 +49,7 @@ Status: open
 
 ### Task 11
 Set a date and a duration for the 3rd meeting, Skype  
-Status: ongoing
+Status: done
 
 ### Task 12
 Create some C# scripts to implement a hexagon under Unity 5, for testing the calculation for the HexCluster   
