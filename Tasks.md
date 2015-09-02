@@ -83,11 +83,15 @@ Implement a java init class - to give fix or random init contitions to the Hex O
 Status: open
 
 ### Task 19
-Implement a Beta Version of the HexCluster Class with the contitions of the "boolean" Vars.  
+Implement a Beta Version of the HexCluster Class with the conditions of the "boolean" Vars.  
 Status: open
 
 ### Task 20
 Refine the Object classes.   
 Status: open
+
+### Task 21
+Implement a Vector3D_2Double1Bool Object class - gives values and set active.  
+Status: fixed, MG 02.09.2015  
 
 
