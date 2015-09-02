@@ -34,3 +34,8 @@ Status: fixed, MG 24.08.2015
 ### Task 11
 Set a date and a duration for the 3rd meeting, Skype  
 Status: fixed, for the 28.08.2015
+
+
+### Task 21
+Implement a Vector3D_2Double1Bool Object class - gives values and set active.  
+Status: fixed, MG 02.09.2015  
