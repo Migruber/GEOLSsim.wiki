@@ -15,3 +15,15 @@ Date: 02.09.2015
 open  
 
 ### Bug02
+ObjectHexBottom needs a method to calculate with the neighbors - angle xz,yz split to an single angle for each neighbor. Also a double[6] neighborAngle must be implemented.  
+Priority state: High  
+Date: 03.09.2015  
+fixed, MG 03.09.2015  
+
+### Bug03
+Calculations with the angles, inputs and outputs in degree, for calculation radiant. Implement new variables or array to calculate deg to rad and rad to deg at the beginning . ending, no Math.deg2rad while the calculation process - not overload!!  
+Priority state: High  
+Date: 03.09.2015  
+open  
+
+### Bug04
